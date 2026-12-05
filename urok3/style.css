@@ -1,0 +1,31 @@
+body {
+	font-family: sans-serif;
+}
+
+table {
+	border-spacing: 0;
+	border-collapse: collapse;
+	margin: 20px;
+}
+
+caption,
+th,
+td,
+tr {
+	border: 1px solid black;
+}
+
+caption {
+	border-bottom: none;
+	font-weight: 700;
+	padding: 2px 5px;
+	font-size: 20px;
+}
+
+td {
+	padding: 2px;
+}
+
+.red {
+	color: red;
+}
