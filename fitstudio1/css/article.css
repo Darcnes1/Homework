@@ -1,0 +1,101 @@
+html {
+	font-family: Ubuntu, sans-serif;
+	font-weight: 400;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+.container {
+	max-width: 1220px;
+	margin: 0 auto;
+}
+
+.article {
+	margin-top: 80px;
+	margin-bottom: 120px;
+}
+
+h1 {
+	font-family: Oswald, sans-serif;
+	font-weight: 600;
+	font-size: 48px;
+	line-height: 115%;
+	color: #2c332f;
+	max-width: 596px;
+	max-height: 110px;
+	text-transform: uppercase;
+	margin: 0px 0px 40px 0px;
+}
+
+p {
+	max-width: 1220px;
+	font-family: Ubuntu, sans-serif;
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 130%;
+	color: #535755;
+	max-width: 1220px;
+}
+
+.photo {
+	margin-top: 80px;
+	margin-bottom: 80px;
+	width: 1220px;
+	width: 100%;
+}
+
+.medium {
+	margin-top: 80px;
+	margin-bottom: 80px;
+}
+
+h2 {
+	margin-bottom: 40px;
+	font-family: Oswald, sans-serif;
+	font-weight: 600;
+	font-size: 36px;
+	line-height: 115%;
+	text-transform: uppercase;
+	color: #2c332f;
+	max-width: 596px;
+	max-height: 41px;
+}
+
+.p2 {
+	margin-bottom: 20px;
+}
+
+ul {
+	max-width: 199px;
+	max-height: 153px;
+	padding-left: 20px;
+	margin-top: 20px;
+}
+
+li {
+	font-family: Ubuntu, sans-serif;
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 130%;
+	color: #535755;
+	margin-bottom: 12px;
+}
+
+.h2-2 {
+	margin: 0;
+}
+
+video {
+	margin-top: 40px;
+	margin-bottom: 40px;
+	width: 1220px;
+	width: 100%;
+	height: 686px;
+}
+
+.p3 {
+	margin-top: 0;
+	margin-bottom: 0px;
+}
